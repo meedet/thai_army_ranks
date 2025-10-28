@@ -1,0 +1,418 @@
+{
+  "ranks": [
+    {
+      "category": "army",
+      "rank_name": "จอมพล",
+      "rank_name_short": "จ.พ.",
+      "description": "ยศสูงสุดของทหารบก ดำรงตำแหน่งผู้บัญชาการสูงสุดของกองทัพ มีอำนาจบังคับบัญชาระดับประเทศ",
+      "img_path": "assets/images/army/im1.png",
+      "rank_index": 1
+    },
+    {
+      "category": "army",
+      "rank_name": "พลเอก",
+      "rank_name_short": "พล.อ.",
+      "description": "ยศนายพลระดับสูง บริหารงานระดับกองทัพ มักดำรงตำแหน่งผู้บัญชาการกองทัพและหน่วยงานระดับชาติ",
+      "img_path": "assets/images/army/im2.png",
+      "rank_index": 2
+    },
+    {
+      "category": "army",
+      "rank_name": "พลโท",
+      "rank_name_short": "พล.ท.",
+      "description": "ยศนายพลระดับกลาง บริหารงานระดับภาค มักดำรงตำแหน่งแม่ทัพภาคและรองผู้บัญชาการ",
+      "img_path": "assets/images/army/im3.png",
+      "rank_index": 3
+    },
+    {
+      "category": "army",
+      "rank_name": "พลตรี",
+      "rank_name_short": "พล.ต.",
+      "description": "ยศนายพลระดับต้น บริหารงานระดับกรม มักดำรงตำแหน่งผู้บัญชาการกรมและหน่วยงานขนาดใหญ่",
+      "img_path": "assets/images/army/im4.png",
+      "rank_index": 4
+    },
+    {
+      "category": "army",
+      "rank_name": "พันเอก",
+      "rank_name_short": "พ.อ.",
+      "description": "ยศนายทหารชั้นสัญญาบัตรระดับสูง บังคับบัญชากรมทหาร มีประสบการณ์การบังคับบัญชาสูง",
+      "img_path": "assets/images/army/im5.png",
+      "rank_index": 5
+    },
+    {
+      "category": "army",
+      "rank_name": "พันโท",
+      "rank_name_short": "พ.ท.",
+      "description": "ยศนายทหารชั้นสัญญาบัตรระดับกลาง บังคับบัญชากองพัน ทำหน้าที่รองผู้บังคับการและงานเฉพาะด้าน",
+      "img_path": "assets/images/army/im6.png",
+      "rank_index": 6
+    },
+    {
+      "category": "army",
+      "rank_name": "พันตรี",
+      "rank_name_short": "พ.ต.",
+      "description": "ยศนายทหารชั้นสัญญาบัตรระดับต้น บังคับบัญชากองพัน ผู้บังคับการระดับกลางของหน่วยรบ",
+      "img_path": "assets/images/army/im7.png",
+      "rank_index": 7
+    },
+    {
+      "category": "army",
+      "rank_name": "ร้อยเอก",
+      "rank_name_short": "ร.อ.",
+      "description": "ยศนายทหารชั้นประทวนระดับสูง บังคับบัญชากองร้อย เรียกว่า 'ผู้กอง' มีผู้ใต้บังคับบัญชาจำนวนมาก",
+      "img_path": "assets/images/army/im8.png",
+      "rank_index": 8
+    },
+    {
+      "category": "army",
+      "rank_name": "ร้อยโท",
+      "rank_name_short": "ร.ท.",
+      "description": "ยศนายทหารชั้นประทวนระดับกลาง บังคับบัญชาระดับหมวด เรียกว่า 'ผู้หมวด' ปฏิบัติงานภาคสนาม",
+      "img_path": "assets/images/army/im9.png",
+      "rank_index": 9
+    },
+    {
+      "category": "army",
+      "rank_name": "ร้อยตรี",
+      "rank_name_short": "ร.ต.",
+      "description": "ยศนายทหารชั้นประทวนระดับต้น บังคับบัญชาระดับหมวด ยศเริ่มต้นของนายทหารสัญญาบัตร",
+      "img_path": "assets/images/army/im10.png",
+      "rank_index": 10
+    },
+    {
+      "category": "army",
+      "rank_name": "จ่าสิบเอก",
+      "rank_name_short": "จ.ส.อ.",
+      "description": "ยศนายสิบชั้นผู้ใหญ่ระดับสูง เป็นผู้ช่วยเหลือนายทหารและควบคุมนายสิบระดับล่าง มีประสบการณ์สูง",
+      "img_path": "assets/images/army/im11.png",
+      "rank_index": 11
+    },
+    {
+      "category": "army",
+      "rank_name": "จ่าสิบโท",
+      "rank_name_short": "จ.ส.ท.",
+      "description": "ยศนายสิบชั้นผู้ใหญ่ระดับกลาง ช่วยงานธุรการและควบคุมการฝึก มีหน้าที่สำคัญในการบริหาร",
+      "img_path": "assets/images/army/im12.png",
+      "rank_index": 12
+    },
+    {
+      "category": "army",
+      "rank_name": "จ่าสิบตรี",
+      "rank_name_short": "จ.ส.ต.",
+      "description": "ยศนายสิบชั้นผู้ใหญ่ระดับต้น รับผิดชอบงานธุรการและการฝึก เป็นหัวหน้างานในหน่วยย่อย",
+      "img_path": "assets/images/army/im13.png",
+      "rank_index": 13
+    },
+    {
+      "category": "army",
+      "rank_name": "สิบเอก",
+      "rank_name_short": "ส.อ.",
+      "description": "ยศนายสิบระดับสูง หัวหน้าหมู่ทหาร รับผิดชอบการฝึกและควบคุมทหารในระดับปฏิบัติการ",
+      "img_path": "assets/images/army/im14.png",
+      "rank_index": 14
+    },
+    {
+      "category": "army",
+      "rank_name": "สิบโท",
+      "rank_name_short": "ส.ท.",
+      "description": "ยศนายสิบระดับกลาง ช่วยหัวหน้าหมู่ในการควบคุมทหาร มีหน้าที่ฝึกอบรมและดูแลทหารใหม่",
+      "img_path": "assets/images/army/im15.png",
+      "rank_index": 15
+    },
+    {
+      "category": "army",
+      "rank_name": "สิบตรี",
+      "rank_name_short": "ส.ต.",
+      "description": "ยศนายสิบระดับต้น ผู้นำทหารในระดับหน่วยเล็ก เป็นยศแรกที่มีผู้ใต้บังคับบัญชา",
+      "img_path": "assets/images/army/im16.png",
+      "rank_index": 16
+    },
+    {
+      "category": "army",
+      "rank_name": "พลทหาร",
+      "rank_name_short": "พลฯ",
+      "description": "ยศพื้นฐานของทหารบก ปฏิบัติหน้าที่ตามคำสั่งผู้บังคับบัญชา เรียนรู้ระเบียบวินัยและทักษะทหาร",
+      "img_path": "assets/images/army/im17.png",
+      "rank_index": 17
+    },
+    {
+      "category": "navy",
+      "rank_name": "จอมพลเรือ",
+      "rank_name_short": "จ.พ.ร.",
+      "description": "ยศสูงสุดของทหารเรือ ดำรงตำแหน่งผู้บัญชาการสูงสุดของกองทัพเรือ มีอำนาจบังคับบัญชาระดับประเทศ",
+      "img_path": "assets/images/navy/im1.png",
+      "rank_index": 1
+    },
+    {
+      "category": "navy",
+      "rank_name": "พลเรือเอก",
+      "rank_name_short": "พล.ร.อ.",
+      "description": "ยศนายพลเรือระดับสูง บริหารงานระดับกองทัพเรือ มักดำรงตำแหน่งผู้บัญชาการกองทัพเรือและหน่วยงานระดับชาติ",
+      "img_path": "assets/images/navy/im2.png",
+      "rank_index": 2
+    },
+    {
+      "category": "navy",
+      "rank_name": "พลเรือโท",
+      "rank_name_short": "พล.ร.ท.",
+      "description": "ยศนายพลเรือระดับกลาง บริหารงานระดับฐานทัพ มักดำรงตำแหน่งผู้บัญชาการฐานทัพเรือและรองผู้บัญชาการ",
+      "img_path": "assets/images/navy/im3.png",
+      "rank_index": 3
+    },
+    {
+      "category": "navy",
+      "rank_name": "พลเรือตรี",
+      "rank_name_short": "พล.ร.ต.",
+      "description": "ยศนายพลเรือระดับต้น บริหารงานระดับกองเรือ มักดำรงตำแหน่งผู้บัญชาการกองเรือและหน่วยงานขนาดใหญ่",
+      "img_path": "assets/images/navy/im4.png",
+      "rank_index": 4
+    },
+    {
+      "category": "navy",
+      "rank_name": "นาวาเอก",
+      "rank_name_short": "น.อ.",
+      "description": "ยศนายทหารเรือชั้นสัญญาบัตรระดับสูง บังคับบัญชาเรือรบขนาดใหญ่ มีประสบการณ์การบังคับบัญชาสูง",
+      "img_path": "assets/images/navy/im5.png",
+      "rank_index": 5
+    },
+    {
+      "category": "navy",
+      "rank_name": "นาวาโท",
+      "rank_name_short": "น.ท.",
+      "description": "ยศนายทหารเรือชั้นสัญญาบัตรระดับกลาง บังคับบัญชาเรือรบระดับกลาง ทำหน้าที่รองผู้บังคับเรือ",
+      "img_path": "assets/images/navy/im6.png",
+      "rank_index": 6
+    },
+    {
+      "category": "navy",
+      "rank_name": "นาวาตรี",
+      "rank_name_short": "น.ต.",
+      "description": "ยศนายทหารเรือชั้นสัญญาบัตรระดับต้น บังคับบัญชาเรือรบขนาดเล็ก ผู้บังคับเรือระดับกลางของหน่วยรบ",
+      "img_path": "assets/images/navy/im7.png",
+      "rank_index": 7
+    },
+    {
+      "category": "navy",
+      "rank_name": "เรือเอก",
+      "rank_name_short": "ร.อ.",
+      "description": "ยศนายทหารเรือชั้นประทวนระดับสูง หัวหน้าฝ่ายในเรือรบ มีผู้ใต้บังคับบัญชาจำนวนมาก",
+      "img_path": "assets/images/navy/im8.png",
+      "rank_index": 8
+    },
+    {
+      "category": "navy",
+      "rank_name": "เรือโท",
+      "rank_name_short": "ร.ท.",
+      "description": "ยศนายทหารเรือชั้นประทวนระดับกลาง หัวหน้าแผนกในเรือรบ ปฏิบัติงานเฉพาะด้านในเรือ",
+      "img_path": "assets/images/navy/im9.png",
+      "rank_index": 9
+    },
+    {
+      "category": "navy",
+      "rank_name": "เรือตรี",
+      "rank_name_short": "ร.ต.",
+      "description": "ยศนายทหารเรือชั้นประทวนระดับต้น หัวหน้าหน่วยย่อย ยศเริ่มต้นของนายทหารเรือสัญญาบัตร",
+      "img_path": "assets/images/navy/im10.png",
+      "rank_index": 10
+    },
+    {
+      "category": "navy",
+      "rank_name": "พันจ่าเอก",
+      "rank_name_short": "พ.จ.อ.",
+      "description": "ยศนายสิบเรือชั้นผู้ใหญ่ระดับสูง ผู้ช่วยเหลือนายทหารเรือและควบคุมลูกเรือ มีประสบการณ์สูง",
+      "img_path": "assets/images/navy/im11.png",
+      "rank_index": 11
+    },
+    {
+      "category": "navy",
+      "rank_name": "พันจ่าโท",
+      "rank_name_short": "พ.จ.ท.",
+      "description": "ยศนายสิบเรือชั้นผู้ใหญ่ระดับกลาง ช่วยงานธุรการและควบคุมการฝึก มีหน้าที่สำคัญในการบริหารเรือ",
+      "img_path": "assets/images/navy/im12.png",
+      "rank_index": 12
+    },
+    {
+      "category": "navy",
+      "rank_name": "พันจ่าตรี",
+      "rank_name_short": "พ.จ.ต.",
+      "description": "ยศนายสิบเรือชั้นผู้ใหญ่ระดับต้น รับผิดชอบงานธุรการและการฝึก เป็นหัวหน้างานในหน่วยย่อย",
+      "img_path": "assets/images/navy/im13.png",
+      "rank_index": 13
+    },
+    {
+      "category": "navy",
+      "rank_name": "จ่าเอก",
+      "rank_name_short": "จ.อ.",
+      "description": "ยศนายสิบเรือระดับสูง หัวหน้าหมู่ลูกเรือ รับผิดชอบการฝึกและควบคุมลูกเรือในระดับปฏิบัติการ",
+      "img_path": "assets/images/navy/im14.png",
+      "rank_index": 14
+    },
+    {
+      "category": "navy",
+      "rank_name": "จ่าโท",
+      "rank_name_short": "จ.ท.",
+      "description": "ยศนายสิบเรือระดับกลาง ช่วยหัวหน้าหมู่ในการควบคุมลูกเรือ มีหน้าที่ฝึกอบรมและดูแลลูกเรือใหม่",
+      "img_path": "assets/images/navy/im15.png",
+      "rank_index": 15
+    },
+    {
+      "category": "navy",
+      "rank_name": "จ่าตรี",
+      "rank_name_short": "จ.ต.",
+      "description": "ยศนายสิบเรือระดับต้น ผู้นำลูกเรือในระดับหน่วยเล็ก เป็นยศแรกที่มีผู้ใต้บังคับบัญชา",
+      "img_path": "assets/images/navy/im16.png",
+      "rank_index": 16
+    },
+    {
+      "category": "navy",
+      "rank_name": "พลทหารเรือ",
+      "rank_name_short": "พลฯ ร.",
+      "description": "ยศพื้นฐานของทหารเรือ ปฏิบัติหน้าที่ตามคำสั่งผู้บังคับบัญชา เรียนรู้ระเบียบวินัยและทักษะการเดินเรือ",
+      "img_path": "assets/images/navy/im17.png",
+      "rank_index": 17
+    },
+    {
+      "category": "air_force",
+      "rank_name": "จอมพลอากาศ",
+      "rank_name_short": "จ.พ.อ.",
+      "description": "ยศสูงสุดของทหารอากาศ ดำรงตำแหน่งผู้บัญชาการสูงสุดของกองทัพอากาศ มีอำนาจบังคับบัญชาระดับประเทศ",
+      "img_path": "assets/images/air_force/im1.png",
+      "rank_index": 1
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พลอากาศเอก",
+      "rank_name_short": "พล.อ.อ.",
+      "description": "ยศนายพลอากาศระดับสูง บริหารงานระดับกองทัพอากาศ มักดำรงตำแหน่งผู้บัญชาการกองทัพอากาศและหน่วยงานระดับชาติ",
+      "img_path": "assets/images/air_force/im2.png",
+      "rank_index": 2
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พลอากาศโท",
+      "rank_name_short": "พล.อ.ท.",
+      "description": "ยศนายพลอากาศระดับกลาง บริหารงานระดับฐานบิน มักดำรงตำแหน่งผู้บัญชาการฐานบินและรองผู้บัญชาการ",
+      "img_path": "assets/images/air_force/im3.png",
+      "rank_index": 3
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พลอากาศตรี",
+      "rank_name_short": "พล.อ.ต.",
+      "description": "ยศนายพลอากาศระดับต้น บริหารงานระดับกองบิน มักดำรงตำแหน่งผู้บัญชาการกองบินและหน่วยงานขนาดใหญ่",
+      "img_path": "assets/images/air_force/im4.png",
+      "rank_index": 4
+    },
+    {
+      "category": "air_force",
+      "rank_name": "นาวาอากาศเอก",
+      "rank_name_short": "น.อ.",
+      "description": "ยศนายทหารอากาศชั้นสัญญาบัตรระดับสูง บังคับบัญชากลุ่มบิน มีประสบการณ์การบังคับบัญชาสูง",
+      "img_path": "assets/images/air_force/im5.png",
+      "rank_index": 5
+    },
+    {
+      "category": "air_force",
+      "rank_name": "นาวาอากาศโท",
+      "rank_name_short": "น.ท.",
+      "description": "ยศนายทหารอากาศชั้นสัญญาบัตรระดับกลาง บังคับบัญชาฝูงบิน ทำหน้าที่รองผู้บังคับการและงานเฉพาะด้าน",
+      "img_path": "assets/images/air_force/im6.png",
+      "rank_index": 6
+    },
+    {
+      "category": "air_force",
+      "rank_name": "นาวาอากาศตรี",
+      "rank_name_short": "น.ต.",
+      "description": "ยศนายทหารอากาศชั้นสัญญาบัตรระดับต้น บังคับบัญชาฟลไฟต์ ผู้บังคับการระดับกลางของหน่วยรบ",
+      "img_path": "assets/images/air_force/im7.png",
+      "rank_index": 7
+    },
+    {
+      "category": "air_force",
+      "rank_name": "เรืออากาศเอก",
+      "rank_name_short": "ร.อ.",
+      "description": "ยศนายทหารอากาศชั้นประทวนระดับสูง หัวหน้าหน่วยบิน มีผู้ใต้บังคับบัญชาจำนวนมาก",
+      "img_path": "assets/images/air_force/im8.png",
+      "rank_index": 8
+    },
+    {
+      "category": "air_force",
+      "rank_name": "เรืออากาศโท",
+      "rank_name_short": "ร.ท.",
+      "description": "ยศนายทหารอากาศชั้นประทวนระดับกลาง นักบินหรือเจ้าหน้าที่เฉพาะด้าน ปฏิบัติงานทางการบิน",
+      "img_path": "assets/images/air_force/im9.png",
+      "rank_index": 9
+    },
+    {
+      "category": "air_force",
+      "rank_name": "เรืออากาศตรี",
+      "rank_name_short": "ร.ต.",
+      "description": "ยศนายทหารอากาศชั้นประทวนระดับต้น นักบินใหม่หรือเจ้าหน้าที่ ยศเริ่มต้นของนายทหารอากาศสัญญาบัตร",
+      "img_path": "assets/images/air_force/im10.png",
+      "rank_index": 10
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พันจ่าอากาศเอก",
+      "rank_name_short": "พ.อ.อ.",
+      "description": "ยศนายสิบอากาศชั้นผู้ใหญ่ระดับสูง ผู้ช่วยเหลือนายทหารอากาศและควบคุมทหารอากาศ มีประสบการณ์สูง",
+      "img_path": "assets/images/air_force/im11.png",
+      "rank_index": 11
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พันจ่าอากาศโท",
+      "rank_name_short": "พ.อ.ท.",
+      "description": "ยศนายสิบอากาศชั้นผู้ใหญ่ระดับกลาง ช่วยงานธุรการและควบคุมการฝึก มีหน้าที่สำคัญในการบริหาร",
+      "img_path": "assets/images/air_force/im12.png",
+      "rank_index": 12
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พันจ่าอากาศตรี",
+      "rank_name_short": "พ.อ.ต.",
+      "description": "ยศนายสิบอากาศชั้นผู้ใหญ่ระดับต้น รับผิดชอบงานธุรการและการฝึก เป็นหัวหน้างานในหน่วยย่อย",
+      "img_path": "assets/images/air_force/im13.png",
+      "rank_index": 13
+    },
+    {
+      "category": "air_force",
+      "rank_name": "จ่าอากาศเอก",
+      "rank_name_short": "จ.อ.",
+      "description": "ยศนายสิบอากาศระดับสูง หัวหน้าหมู่ทหารอากาศ รับผิดชอบการฝึกและควบคุมทหารในระดับปฏิบัติการ",
+      "img_path": "assets/images/air_force/im14.png",
+      "rank_index": 14
+    },
+    {
+      "category": "air_force",
+      "rank_name": "จ่าอากาศโท",
+      "rank_name_short": "จ.ท.",
+      "description": "ยศนายสิบอากาศระดับกลาง ช่วยหัวหน้าหมู่ในการควบคุมทหาร มีหน้าที่ฝึกอบรมและดูแลทหารใหม่",
+      "img_path": "assets/images/air_force/im15.png",
+      "rank_index": 15
+    },
+    {
+      "category": "air_force",
+      "rank_name": "จ่าอากาศตรี",
+      "rank_name_short": "จ.ต.",
+      "description": "ยศนายสิบอากาศระดับต้น ผู้นำทหารในระดับหน่วยเล็ก เป็นยศแรกที่มีผู้ใต้บังคับบัญชา",
+      "img_path": "assets/images/air_force/im16.png",
+      "rank_index": 16
+    },
+    {
+      "category": "air_force",
+      "rank_name": "พลทหารอากาศ",
+      "rank_name_short": "พลฯ อ.",
+      "description": "ยศพื้นฐานของทหารอากาศ ปฏิบัติหน้าที่ตามคำสั่งผู้บังคับบัญชา เรียนรู้ระเบียบวินัยและทักษะการบิน",
+      "img_path": "assets/images/air_force/im17.png",
+      "rank_index": 17
+    }
+  ],
+  "profile": {
+    "name": "สมชาย ใจดี",
+    "age": 25,
+    "code": "66310000",
+    "rank_id": null
+  }
+}
